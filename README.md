@@ -163,8 +163,7 @@ Maps state codes: 0 -> NOMINAL, 1 -> DEGRADATION_WARNING,
   or recalibrate by creating a new CircuitBreaker instance.
 
 - **Not a replacement for metrics dashboards.** ISR-SRE flags statistical
-  anomalies. It won't detect business-logic bugs (e.g. "orders should be
-  >100/min") or threshold violations you already know about.
+  anomalies. It won't detect business-logic bugs (e.g. "orders should be >100/min") or threshold violations you already know about.
 
 - **Consensus parameter requires tuning.** Default consensus=3 assumes
   3+ sensors monitor the same service. With fewer sensors, set consensus=1.
